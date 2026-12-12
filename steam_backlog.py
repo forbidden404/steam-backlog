@@ -290,7 +290,7 @@ views:
     cardSize: 160
     imageAspectRatio: 1.33
     imageFit: contain
-  - type: table
+  - type: cards
     name: Backlog, shortest first
     filters:
       and:
@@ -308,7 +308,11 @@ views:
         direction: ASC
     summaries:
       formula.time_to_beat: Sum
-  - type: table
+    image: note.cover_url
+    cardSize: 160
+    imageAspectRatio: 1.33
+    imageFit: contain
+  - type: cards
     name: Backlog, time unknown
     filters:
       and:
@@ -324,7 +328,11 @@ views:
     sort:
       - property: file.name
         direction: ASC
-  - type: table
+    image: note.cover_url
+    cardSize: 160
+    imageAspectRatio: 1.33
+    imageFit: contain
+  - type: cards
     name: Started, not finished
     filters:
       and:
@@ -341,7 +349,11 @@ views:
     sort:
       - property: last_played
         direction: DESC
-  - type: table
+    image: note.cover_url
+    cardSize: 160
+    imageAspectRatio: 1.33
+    imageFit: contain
+  - type: cards
     name: Finished
     filters:
       and:
@@ -355,7 +367,11 @@ views:
     sort:
       - property: finished_at
         direction: DESC
-  - type: table
+    image: note.cover_url
+    cardSize: 160
+    imageAspectRatio: 1.33
+    imageFit: contain
+  - type: cards
     name: All games
     order:
       - file.name
@@ -369,6 +385,10 @@ views:
     sort:
       - property: file.name
         direction: ASC
+    image: note.cover_url
+    cardSize: 160
+    imageAspectRatio: 1.33
+    imageFit: contain
 """
 
 
